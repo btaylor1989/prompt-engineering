@@ -3,7 +3,7 @@ This guide describes how to create effective prompts that get the best responses
 
 ## Table of Contents
 
-- [Overview] (./index.md)
+- [Overview](./index.md)
 - [What is a Prompt?](./whats-a-prompt.md)
 - [What is Prompt Engineering?](./what-is-prompt-engr.md)
 - [Techniques](./techniques.md)

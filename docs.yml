@@ -1,1 +1,8 @@
-
+mkdocs.yml
+docs/
+    index.md
+    whats-a-prompt.md
+    what-is-prompt-engr.md
+    techniques.md
+      techniques/use-core-prompt-components.md
+      techniques/use-examples.md

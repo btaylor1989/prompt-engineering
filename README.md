@@ -8,4 +8,4 @@ This guide describes how to create effective prompts that get the best responses
 - [What is Prompt Engineering?](docs/what-is-prompt-engr.md)
 - [Techniques](docs/techniques.md)
 - [Use Core Prompt Components](docs/techniques/use-core-prompt-components.md)
-- [Use Examples](docs/techniques/use-examples.md)# prompt-engineering
+- [Use Examples](docs/techniques/use-examples.md)

@@ -37,6 +37,6 @@ The document is intended for external customers using a technical product (for e
 
 Present your recommendations as a numbered list, with each item including a brief rationale."
 
-[← Previous](main/docs/techniques.md) | [Next: Use Examples →](use-examples.md)
+[← Previous](../techniques.md) | [Next: Use Examples →](use-examples.md)
 
-[Home](main/docs/index.md)
+[Home](../index.md)

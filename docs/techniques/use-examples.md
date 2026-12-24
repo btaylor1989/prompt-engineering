@@ -10,3 +10,4 @@ Example:
 
 2. The document structure could be confusing for readers. It mixes feature descriptions with installation instructions. Define the feature first, then explain how to install it and use it. This structure helps guide the reader and is easier to understand.”
 
+[Home](../index.md)

@@ -13,3 +13,5 @@ Prompt engineering is the practice of optimizing prompts to get the required res
 > Clearly define and structure your prompt to get accurate and repeatable responses from the model. Models respond best to explicit instructions and perform poorly with vague or incomplete instructions.
 
 > Tell the model exactly what you want. The [Techniques](docs/techniques.md) section describes how to create explicit prompts that increase the likelihood of getting the correct response from the model.
+>
+> [← Guide Home](index.md) | [Next: Techniques →](techniques.md)

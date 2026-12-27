@@ -4,7 +4,8 @@ The following sections describe the techniques for building successful prompts.
 
 - Learn the [core prompt components](#use-core-prompt-components) that comprise a good prompt
 - Provide the AI with [examples](#use-examples) of what a useful response looks like
-
+- Use [chain-of-thought](#chain-of-thought) prompting to get the model to reason step-by-step
+- [Fine-tune](#fine-tune) the prompt until the output is satisfactory
 
 ## 1. Use the Core Prompt Components <span id="use-core-prompt-components">
 
@@ -68,7 +69,7 @@ The document is intended for external customers using a technical product (for e
 
 Present your recommendations as a numbered list, with each item including a brief rationale."
 
-## 3. Use Chain-of-Thought Prompting
+## 3. Use Chain-of-Thought Prompting <span id = "chain-of-thought">
 
 Chain-of-thought prompting involves instructing the AI to reason through the prompt step-by-step so you can see how the AI came up with its answer.
 
@@ -76,8 +77,8 @@ For example, "explain why you answered the way you did and provide proof through
 
 You can then determine if its sources and methodology are reasonable.
 
-## 4. Fine-tune the Prompt
+## 4. Fine-tune the Prompt <span id = "fine-tune">
 
 After building a prompt, test different aspects of the prompt. For example, does the AI's answer change if the context is reworded? Are longer outputs more helpful, or do they provide too much unnecessary detail?
 
-[← Guide Home](index.md) | [Next: Core Prompt Components →](techniques/use-core-prompt-components.md)
+[← Guide Home](index.md) 

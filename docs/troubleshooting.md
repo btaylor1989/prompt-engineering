@@ -7,3 +7,7 @@ Use the following checklist to identify potential issues that could cause prompt
 - **Mistakes:** Are there typos or misused words?
 - **Complexity:** Is the prompt too complex? Try [using multiple small prompts](docs/techniques.md#simplify-complex-tasks)
 - Adjust one prompt component at a time to isolate the failure
+
+[← Previous: Techniques](techniques.md) 
+
+[Home](index.md)

@@ -107,4 +107,4 @@ Provide recommendations for updating the user guide based on the feedback areas.
 Input: Task_2_data
 ```
 
-[← Guide Home](index.md) 
+[← Guide Home](index.md) | [→ Next: Troubleshooting](troubleshooting.md)

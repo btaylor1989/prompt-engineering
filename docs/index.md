@@ -24,6 +24,6 @@ Use the following techniques:
 
 > Note: Always check the model's output for accuracy.
 
-Learn more about the prompting techniques:
+Learn how to implement the prompting techniques:
 
 [Next: Prompting Techniques →](techniques.md)
